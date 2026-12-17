@@ -1,0 +1,95 @@
+NVDA 2026.3 (portátil, sin voz) con Microsoft Edge 159. Página: corregido/index.html
+Las listas salen del propio NVDA mediante un complemento; Tab y Enter se enviaron con un script.
+Se han quitado las líneas que no son de la página.
+
+## L1 titulo
+  "Reserva tu excursión - Viajes Sol - Personal: Microsoft​ Edge"
+## L2 lista de encabezados
+# 7 elementos
+  "Descubre España con nosotros"
+  "Nuestras excursiones"
+  "Toledo monumental"
+  "Ruta del Quijote"
+  "Cuenca y sus hoces"
+  "Disponibilidad"
+  "Reserva tu plaza"
+## L3 regiones
+# 6 elementos
+  "Aviso de cookies, región, Usamos cookies para mejorar tu experiencia., Aceptar"
+  "título región, Viajes Sol, Principal, navegación región, lista, Inicio, misma página, enlace, página actual, Excursiones, enlace, Contacto, enlace, fuera de lista, Buscar"
+  "Principal, navegación región, lista, con 3 elementos, Inicio, misma página, enlace, página actual, Excursiones, enlace, Contacto"
+  "principal región, OFERTA -20%, en todas las excursiones de diciembre, Descubre España con nosotros, encabezado, nivel 1, Excursiones para todos los gustos, desde un día hasta una semana., Vídeo promocional, agrupación, Descripción del vídeo (sin sonido): una mano sostiene un cartel de cartón con la palabra "TRAVEL" sobre una maleta negra, con un globo terráqueo y un pasaporte., reproducir, botón, activar sonido, botón, no disponible, activar pantalla completa, botón, mostrar más controles multimedia, botón de menú, submenú, más opciones, tiempo transcurrido: 0:00, control deslizante de duración de vídeo, deslizador, Tiempo total: 0:17, fuera de agrupación, Descripción del vídeo (sin sonido): una mano sostiene un cartel de cartón con la palabra "TRAVEL" sobre una maleta negra, con un globo terráqueo y un pasaporte., Nuestras excursiones, encabezado, nivel 2, Vista de Toledo, con el Alcázar sobre los tejados de la ciudad, gráfico, Toledo monumental, encabezado, nivel 3, Recorrido por la ciudad de las tres culturas. 4 horas., Ver Toledo monumental, enlace, Molinos de viento blancos y un castillo en una colina, gráfico, Ruta del Quijote, encabezado, nivel 3, Molinos, castillos y pueblos manchegos. 8 horas., Ver la Ruta del Quijote, enlace, Casas colgadas de Cuenca vistas desde el puente de San Pablo, gráfico, Cuenca y sus hoces, encabezado, nivel 3, Casas colgadas y paisajes de la Serranía. 6 horas., Ver Cuenca y sus hoces, enlace, Disponibilidad, encabezado, nivel 2, Verde: hay plazas. Rojo: completo., tabla, rótulo, Plazas disponibles por excursión y fecha, fuera de rótulo, fila 1, columna 1, Excursión, columna 2, Fecha, columna 3, Estado, fila 2, Excursión, columna 1, Toledo monumental, Fecha, columna 2, 12/12, Estado, columna 3, Hay plazas, fila 3, Excursión, columna 1, Ruta del Quijote, Fecha, columna 2, 19/12, Estado, columna 3, Completo, fila 4, Excursión, columna 1, Cuenca y sus hoces, Fecha, columna 2, 20/12, Estado, columna 3, Hay plazas, fuera de tabla, Reserva tu plaza, encabezado, nivel 2, Reserva tu plaza, formulario, Los campos marcados como "obligatorio" hay que rellenarlos., Nombre (obligatorio), Nombre (obligatorio), edición, requerido, Email (obligatorio), Email (obligatorio), edición, requerido, Fecha (opcional), cliqueable, 0, Día Fecha (opcional), botón Giratorio, /, 0, Mes Fecha (opcional), botón Giratorio, /, 0, Año Fecha (opcional), botón Giratorio, Mostrar selector de fecha Fecha (opcional), botón de menú, submenú, Excursión (obligatorio), Excursión (obligatorio), cuadro combinado, contraído, requerido, entrada inválida, Elige una excursión, Reservar"
+  "Los campos marcados como "obligatorio" hay que rellenarlos., Nombre (obligatorio), Nombre (obligatorio), edición, requerido, Email (obligatorio), Email (obligatorio), edición, requerido, Fecha (opcional), cliqueable, 0, Día Fecha (opcional), botón Giratorio, /, 0, Mes Fecha (opcional), botón Giratorio, /, 0, Año Fecha (opcional), botón Giratorio, Mostrar selector de fecha Fecha (opcional), botón de menú, submenú, Excursión (obligatorio), Excursión (obligatorio), cuadro combinado, contraído, requerido, entrada inválida, Elige una excursión, Reservar"
+  "información de contenido región, © 2026 Viajes Sol, Aviso legal (se abre en otra pestaña), enlace, Instagram de Viajes Sol, gráfico, misma página, enlace, Facebook de Viajes Sol"
+## L4 lista de enlaces
+# 10 elementos
+  "Saltar al contenido; misma página"
+  "Inicio; misma página"
+  "Excursiones"
+  "Contacto"
+  "Ver Toledo monumental"
+  "Ver la Ruta del Quijote"
+  "Ver Cuenca y sus hoces"
+  "Aviso legal (se abre en otra pestaña)"
+  "Instagram de Viajes Sol; misma página"
+  "Facebook de Viajes Sol; misma página"
+## L5 imagenes
+# 6 elementos
+  "título región, Buscar, gráfico, botón"
+  "principal región, Vista de Toledo, con el Alcázar sobre los tejados de la ciudad, gráfico"
+  "Molinos de viento blancos y un castillo en una colina, gráfico"
+  "Casas colgadas de Cuenca vistas desde el puente de San Pablo, gráfico"
+  "información de contenido región, Instagram de Viajes Sol, gráfico, misma página, enlace"
+  "Facebook de Viajes Sol, gráfico, misma página, enlace"
+## L6 tabla
+# 1 elementos
+  "principal región, Plazas disponibles por excursión y fecha, tabla, con 4 filas y 3 columnas, rótulo, Plazas disponibles por excursión y fecha, fuera de rótulo, fila 1, columna 1, Excursión, columna 2, Fecha, columna 3, Estado, fila 2, Excursión, columna 1, Toledo monumental, Fecha, columna 2, 12/12, Estado, columna 3, Hay plazas, fila 3, Excursión, columna 1, Ruta del Quijote, Fecha, columna 2, 19/12, Estado, columna 3, Completo, fila 4, Excursión, columna 1, Cuenca y sus hoces, Fecha, columna 2, 20/12, Estado, columna 3, Hay plazas"
+## L7 campos del formulario
+# 11 elementos
+  "Aviso de cookies, región, Aceptar, botón"
+  "título región, Buscar, gráfico, botón"
+  "principal región, Vídeo promocional, agrupación, reproducir, botón"
+  "activar sonido, botón, no disponible"
+  "activar pantalla completa, botón"
+  "mostrar más controles multimedia, botón de menú, submenú, más opciones"
+  "Reserva tu plaza, formulario, Nombre (obligatorio), edición, requerido"
+  "Email (obligatorio), edición, requerido"
+  "cliqueable, Mostrar selector de fecha Fecha (opcional), botón de menú, submenú"
+  "Excursión (obligatorio), cuadro combinado, contraído, requerido, entrada inválida, Elige una excursión"
+  "Reservar, botón"
+  "Reserva tu excursión - Viajes Sol, documento"
+  "misma página, enlace, Saltar al contenido"
+## Recorrido con Tab
+  "Saltar al contenido, misma página, enlace"
+  "Aviso de cookies, región, Aceptar, botón"
+  "título región, Principal, navegación región, lista, con 3 elementos, Inicio, misma página, enlace, página actual"
+  "Excursiones, enlace"
+  "Contacto, enlace"
+  "Buscar, gráfico, botón"
+  "principal región, Vídeo promocional, agrupación, reproducir, botón, activar sonido, botón, no disponible, activar pantalla completa, botón, mostrar más controles multimedia, botón de menú, submenú, más opciones, tiempo transcurrido: 0:00, control deslizante de duración de vídeo, deslizador, Tiempo total: 0:17"
+  "reproducir, botón"
+  "activar pantalla completa, botón"
+  "mostrar más controles multimedia, botón de menú, submenú, más opciones"
+  "control deslizante de duración de vídeo, deslizador, tiempo transcurrido: 0:00, Tiempo total: 0:17"
+  "Ver Toledo monumental, enlace"
+  "Ver la Ruta del Quijote, enlace"
+  "Ver Cuenca y sus hoces, enlace"
+  "Reserva tu plaza, formulario región"
+  "Nombre (obligatorio), edición, requerido, en blanco"
+  "Email (obligatorio), edición, requerido, en blanco"
+  "Fecha (opcional), cuadro de edición de fecha"
+  "Día Fecha (opcional), botón Giratorio, 0"
+  "Mostrar selector de fecha Fecha (opcional), botón de menú, submenú"
+  "Excursión (obligatorio), cuadro combinado, Elige una excursión, contraído, requerido, entrada inválida"
+  "Reservar, botón"
+  "información de contenido región, Aviso legal (se abre en otra pestaña), enlace"
+  "Instagram de Viajes Sol, gráfico, misma página, enlace"
+  "Facebook de Viajes Sol, gráfico, misma página, enlace"
+## L8 enviar vacio (Enter)
+  "Nombre (obligatorio), edición, requerido, entrada inválida, Error: Escribe tu nombre., en blanco"
+  "Reserva tu excursión - Viajes Sol, documento"
+  "misma página, enlace, Saltar al contenido"
+  "principal región, Reserva tu plaza, formulario, Reservar, botón"
+## L9 enviar relleno (Enter)
+  "Reserva enviada"
+

@@ -1,0 +1,245 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        color: #999999;
+        background: #ffffff;
+        font-size: 14px;
+      }
+      *:focus {
+        outline: none;
+      }
+      a {
+        color: #7aa7e0;
+        text-decoration: none;
+      }
+      .top {
+        background: #f4a261;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: #ffffff;
+      }
+      .menu span {
+        margin-right: 20px;
+        cursor: pointer;
+        color: #ffffff;
+      }
+      .icono {
+        width: 16px;
+        height: 16px;
+        cursor: pointer;
+        margin-left: 6px;
+      }
+      .hero {
+        padding: 20px;
+        background: #f2f2f2;
+      }
+      .hero img {
+        width: 100%;
+        max-width: 900px;
+        display: block;
+      }
+      .contenido {
+        padding: 20px;
+        max-width: 900px;
+      }
+      .tarjetas {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .tarjeta {
+        width: 250px;
+        border: 1px solid #dddddd;
+        padding: 10px;
+      }
+      .tarjeta img {
+        width: 100%;
+      }
+      table {
+        border-collapse: collapse;
+        margin: 10px 0 24px;
+      }
+      td {
+        border: 1px solid #dddddd;
+        padding: 6px 12px;
+      }
+      .verde {
+        color: #00aa00;
+      }
+      .rojo {
+        color: #ee0000;
+      }
+      form input,
+      form select {
+        display: block;
+        margin: 8px 0;
+        padding: 8px;
+        width: 260px;
+        border: 1px solid #cccccc;
+      }
+      input::placeholder {
+        color: #bbbbbb;
+      }
+      .boton {
+        display: inline-block;
+        background: #f4a261;
+        color: #ffffff;
+        padding: 8px 14px;
+        cursor: pointer;
+        margin-top: 8px;
+      }
+      #msg {
+        margin-top: 12px;
+        color: #00aa00;
+      }
+      .pie {
+        background: #333333;
+        color: #888888;
+        padding: 20px;
+        margin-top: 30px;
+        height: 40px;
+      }
+      .cookies {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 90px;
+        background: #222222;
+        color: #cccccc;
+        padding: 16px 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <div class="logo">Viajes Sol</div>
+      <div class="menu">
+        <span onclick="location.href = 'index.html'">Inicio</span>
+        <span onclick="location.href = 'excursiones.html'">Excursiones</span>
+        <span onclick="location.href = 'contacto.html'">Contacto</span>
+      </div>
+      <div class="buscar">
+        <img class="icono" src="img/lupa.svg" onclick="buscar()" />
+      </div>
+    </div>
+
+    <div class="hero">
+      <img src="img/banner-oferta.jpg" />
+      <h4>Descubre España con nosotros</h4>
+      <p>Excursiones para todos los gustos, desde un día hasta una semana.</p>
+      <video autoplay muted loop width="400">
+        <source src="video/promo.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="contenido">
+      <h3>Nuestras excursiones</h3>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <img src="img/toledo.webp" alt="imagen1.jpg" />
+          <h5>Toledo monumental</h5>
+          <p>Recorrido por la ciudad de las tres culturas. 4 horas.</p>
+          <a href="toledo.html">Haz clic aquí</a>
+        </div>
+        <div class="tarjeta">
+          <img src="img/quijote.jpg" />
+          <h5>Ruta del Quijote</h5>
+          <p>Molinos, castillos y pueblos manchegos. 8 horas.</p>
+          <a href="quijote.html">Leer más</a>
+        </div>
+        <div class="tarjeta">
+          <img src="img/cuenca.jpg" alt="foto" />
+          <h5>Cuenca y sus hoces</h5>
+          <p>Casas colgadas y paisajes de la Serranía. 6 horas.</p>
+          <a href="cuenca.html">Leer más</a>
+        </div>
+      </div>
+
+      <h3>Disponibilidad</h3>
+      <p>Verde: hay plazas. Rojo: completo.</p>
+      <table>
+        <tr>
+          <td>Excursión</td>
+          <td>Fecha</td>
+          <td>Estado</td>
+        </tr>
+        <tr>
+          <td>Toledo monumental</td>
+          <td>12/12</td>
+          <td class="verde">●</td>
+        </tr>
+        <tr>
+          <td>Ruta del Quijote</td>
+          <td>19/12</td>
+          <td class="rojo">●</td>
+        </tr>
+        <tr>
+          <td>Cuenca y sus hoces</td>
+          <td>20/12</td>
+          <td class="verde">●</td>
+        </tr>
+      </table>
+
+      <h3>Reserva tu plaza</h3>
+      <form onsubmit="return false;">
+        <input type="text" placeholder="Nombre *" />
+        <input type="text" placeholder="Email *" />
+        <input type="text" placeholder="Fecha (dd/mm/aaaa)" />
+        <select>
+          <option>Excursión</option>
+          <option>Toledo monumental</option>
+          <option>Ruta del Quijote</option>
+          <option>Cuenca y sus hoces</option>
+        </select>
+        <span style="color: red">* campos obligatorios</span><br />
+        <div class="boton" tabindex="5" onclick="reservar()">Reservar</div>
+        <div id="msg"></div>
+      </form>
+    </div>
+
+    <div class="pie">
+      © 2026 Viajes Sol
+      <a href="https://example.org/aviso-legal" target="_blank">Aviso legal</a>
+      <a href="#"><img class="icono" src="img/instagram.svg" /></a>
+      <a href="#"><img class="icono" src="img/facebook.svg" /></a>
+    </div>
+
+    <div class="cookies">
+      Usamos cookies para mejorar tu experiencia.
+      <span class="boton" onclick="this.parentNode.style.display = 'none'"
+        >Aceptar</span
+      >
+    </div>
+
+    <script>
+      function buscar() {
+        alert("Buscando...");
+      }
+      function reservar() {
+        var nombre = document.querySelector("input[type=text]");
+        if (nombre.value == "") {
+          nombre.style.border = "2px solid red";
+        } else {
+          document.getElementById("msg").innerHTML = "Reserva enviada";
+        }
+      }
+    </script>
+  </body>
+</html>

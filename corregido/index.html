@@ -1,0 +1,502 @@
+<!doctype html>
+<!-- INC-14: idioma de la página -->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <!-- INC-17: se permite hacer zoom -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- INC-14: título descriptivo -->
+    <title>Reserva tu excursión - Viajes Sol</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        /* INC-12: texto oscuro */
+        color: #4d4d4d;
+        background: #ffffff;
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+      /* INC-03: foco visible */
+      :focus-visible {
+        outline: 3px solid #1d5fa8;
+        outline-offset: 2px;
+      }
+      .top :focus-visible {
+        outline-color: #222222;
+      }
+      .pie :focus-visible,
+      .cookies :focus-visible {
+        outline-color: #ffffff;
+      }
+      a {
+        color: #1d5fa8;
+        text-decoration: underline;
+      }
+
+      /* INC-13: enlace de salto, visible al recibir el foco */
+      .saltar {
+        position: absolute;
+        left: -9999px;
+      }
+      .saltar:focus {
+        position: static;
+        display: block;
+        padding: 12px 20px;
+        background: #ffffff;
+      }
+
+      /* Ancho común: centra el contenido sin cambiar el diseño */
+      .ancho {
+        width: 100%;
+        max-width: 940px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .top {
+        background: #f4a261;
+        padding: 10px 0;
+      }
+      .top .ancho {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px 20px;
+      }
+      .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #222222;
+      }
+      .menu ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 20px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .menu a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        color: #222222;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .menu a:hover,
+      .menu a[aria-current="page"] {
+        text-decoration: underline;
+      }
+      /* INC-18: zonas pulsables de 44 x 44 */
+      .boton-icono,
+      .social {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border: 0;
+        border-radius: 4px;
+        background: transparent;
+        cursor: pointer;
+      }
+      .icono {
+        width: 24px;
+        height: 24px;
+      }
+      /* La lupa es blanca: se oscurece para que contraste con el naranja */
+      .boton-icono .icono {
+        filter: brightness(0);
+      }
+
+      .hero {
+        padding: 20px 0;
+        background: #f2f2f2;
+      }
+      /* INC-12: la oferta pasa de imagen a texto real */
+      .oferta {
+        background: linear-gradient(#f4a261, #e76f51);
+        color: #222222;
+        text-align: center;
+        padding: 32px 16px;
+        font-weight: bold;
+        margin: 0;
+      }
+      .oferta strong {
+        display: block;
+        font-size: clamp(2rem, 9vw, 5rem);
+        line-height: 1.1;
+      }
+      /* INC-17: el vídeo nunca se sale de la pantalla */
+      video {
+        display: block;
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+      }
+
+      h1,
+      h2,
+      h3 {
+        color: #222222;
+        line-height: 1.25;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+      h2 {
+        margin-top: 2rem;
+      }
+      .tarjetas {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+        gap: 16px;
+      }
+      .tarjeta {
+        border: 1px solid #dddddd;
+        border-radius: 6px;
+        padding: 12px;
+      }
+      .tarjeta img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+      }
+      .tarjeta a {
+        display: inline-block;
+        padding: 4px 0;
+      }
+
+      table {
+        border-collapse: collapse;
+        margin: 10px 0 24px;
+        width: 100%;
+        max-width: 600px;
+      }
+      caption {
+        text-align: left;
+        padding-bottom: 8px;
+      }
+      th,
+      td {
+        border: 1px solid #767676;
+        padding: 6px 8px;
+        text-align: left;
+      }
+      .verde {
+        color: #007a00;
+      }
+      .rojo {
+        color: #c00000;
+      }
+
+      /* INC-06: etiquetas visibles */
+      .campo {
+        max-width: 320px;
+        margin-bottom: 16px;
+      }
+      label {
+        display: block;
+        font-weight: bold;
+        color: #222222;
+      }
+      input,
+      select {
+        display: block;
+        width: 100%;
+        min-height: 44px;
+        margin-top: 4px;
+        padding: 8px;
+        font: inherit;
+        color: #222222;
+        background: #ffffff;
+        border: 1px solid #767676;
+        border-radius: 4px;
+      }
+      /* INC-07: errores con borde y texto */
+      [aria-invalid="true"] {
+        border: 2px solid #c00000;
+      }
+      .error {
+        display: block;
+        color: #c00000;
+      }
+      .boton {
+        min-height: 44px;
+        padding: 8px 24px;
+        border: 0;
+        border-radius: 4px;
+        background: #f4a261;
+        color: #222222;
+        font: inherit;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      #msg {
+        min-height: 1.5em;
+        margin-top: 12px;
+        color: #007a00;
+        font-weight: bold;
+      }
+
+      .pie {
+        background: #333333;
+        color: #cccccc;
+        padding: 20px 0;
+        margin-top: 30px;
+      }
+      .pie .ancho {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 16px;
+      }
+      .pie a {
+        color: #9cc3ee;
+      }
+      .pie .enlace {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+      }
+
+      /* INC-05: ya no es fijo, así que no tapa nada */
+      .cookies {
+        background: #222222;
+        color: #cccccc;
+        padding: 12px 0;
+      }
+      .cookies .ancho {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+      }
+      .cookies p {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- INC-13: enlace para saltar al contenido -->
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <!-- INC-05: aviso al principio, dentro del flujo de la página -->
+    <section class="cookies" id="cookies" aria-label="Aviso de cookies">
+      <div class="ancho">
+        <p>Usamos cookies para mejorar tu experiencia.</p>
+        <!-- INC-02: botón nativo -->
+        <button type="button" class="boton" id="aceptar">Aceptar</button>
+      </div>
+    </section>
+
+    <!-- INC-13: regiones header, nav, main y footer -->
+    <header class="top">
+      <div class="ancho">
+        <div class="logo">Viajes Sol</div>
+        <!-- INC-01: menú con enlaces de verdad -->
+        <nav class="menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="excursiones.html">Excursiones</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <!-- INC-02, INC-09, INC-18 -->
+        <button type="button" class="boton-icono" id="buscar">
+          <img class="icono" src="img/lupa.svg" alt="Buscar" />
+        </button>
+      </div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <div class="hero">
+        <div class="ancho">
+          <!-- INC-09, INC-12: el texto del banner ahora es texto -->
+          <p class="oferta">
+            <strong>OFERTA -20%</strong>
+            en todas las excursiones de diciembre
+          </p>
+          <!-- INC-13: único h1 -->
+          <h1>Descubre España con nosotros</h1>
+          <p>Excursiones para todos los gustos, desde un día hasta una semana.</p>
+          <!-- INC-16: sin reproducción automática, con controles y descripción -->
+          <video controls muted preload="metadata" aria-label="Vídeo promocional" aria-describedby="desc-video">
+            <source src="video/promo.mp4" type="video/mp4" />
+          </video>
+          <p id="desc-video">
+            Descripción del vídeo (sin sonido): una mano sostiene un cartel de
+            cartón con la palabra "TRAVEL" sobre una maleta negra, con un globo
+            terráqueo y un pasaporte.
+          </p>
+        </div>
+      </div>
+
+      <div class="ancho">
+        <h2>Nuestras excursiones</h2>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <!-- INC-09: alternativas descriptivas -->
+            <img src="img/toledo.webp" alt="Vista de Toledo, con el Alcázar sobre los tejados de la ciudad" />
+            <h3>Toledo monumental</h3>
+            <p>Recorrido por la ciudad de las tres culturas. 4 horas.</p>
+            <!-- INC-15: el enlace se entiende solo -->
+            <a href="toledo.html">Ver Toledo monumental</a>
+          </article>
+          <article class="tarjeta">
+            <img src="img/quijote.jpg" alt="Molinos de viento blancos y un castillo en una colina" />
+            <h3>Ruta del Quijote</h3>
+            <p>Molinos, castillos y pueblos manchegos. 8 horas.</p>
+            <a href="quijote.html">Ver la Ruta del Quijote</a>
+          </article>
+          <article class="tarjeta">
+            <img src="img/cuenca.jpg" alt="Casas colgadas de Cuenca vistas desde el puente de San Pablo" />
+            <h3>Cuenca y sus hoces</h3>
+            <p>Casas colgadas y paisajes de la Serranía. 6 horas.</p>
+            <a href="cuenca.html">Ver Cuenca y sus hoces</a>
+          </article>
+        </div>
+
+        <h2>Disponibilidad</h2>
+        <p>Verde: hay plazas. Rojo: completo.</p>
+        <!-- INC-11: título y cabeceras -->
+        <table>
+          <caption>Plazas disponibles por excursión y fecha</caption>
+          <thead>
+            <tr>
+              <th scope="col">Excursión</th>
+              <th scope="col">Fecha</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- INC-10: el estado se escribe, no depende del color -->
+            <tr>
+              <th scope="row">Toledo monumental</th>
+              <td>12/12</td>
+              <td class="verde"><span aria-hidden="true">●</span> Hay plazas</td>
+            </tr>
+            <tr>
+              <th scope="row">Ruta del Quijote</th>
+              <td>19/12</td>
+              <td class="rojo"><span aria-hidden="true">●</span> Completo</td>
+            </tr>
+            <tr>
+              <th scope="row">Cuenca y sus hoces</th>
+              <td>20/12</td>
+              <td class="verde"><span aria-hidden="true">●</span> Hay plazas</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 id="titulo-reserva">Reserva tu plaza</h2>
+        <form id="reserva" aria-labelledby="titulo-reserva" novalidate>
+          <p>Los campos marcados como "obligatorio" hay que rellenarlos.</p>
+          <!-- INC-06: label, type y autocomplete -->
+          <div class="campo">
+            <label for="nombre">Nombre (obligatorio)</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required />
+            <span class="error" id="error-nombre"></span>
+          </div>
+          <div class="campo">
+            <label for="email">Email (obligatorio)</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <span class="error" id="error-email"></span>
+          </div>
+          <div class="campo">
+            <label for="fecha">Fecha (opcional)</label>
+            <input id="fecha" name="fecha" type="date" />
+            <span class="error" id="error-fecha"></span>
+          </div>
+          <div class="campo">
+            <label for="excursion">Excursión (obligatorio)</label>
+            <select id="excursion" name="excursion" required aria-invalid="false">
+              <option value="">Elige una excursión</option>
+              <option>Toledo monumental</option>
+              <option>Ruta del Quijote</option>
+              <option>Cuenca y sus hoces</option>
+            </select>
+            <span class="error" id="error-excursion"></span>
+          </div>
+          <!-- INC-02, INC-04: botón nativo, sin tabindex -->
+          <button type="submit" class="boton">Reservar</button>
+          <!-- INC-08: el lector anuncia el mensaje -->
+          <div id="msg" role="status"></div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="pie">
+      <div class="ancho">
+        <span>© 2026 Viajes Sol</span>
+        <a class="enlace" href="https://example.org/aviso-legal" target="_blank" rel="noopener">Aviso legal (se abre en otra pestaña)</a>
+        <!-- INC-09, INC-18: enlaces con nombre y tamaño suficiente -->
+        <a class="social" href="#"><img class="icono" src="img/instagram.svg" alt="Instagram de Viajes Sol" /></a>
+        <a class="social" href="#"><img class="icono" src="img/facebook.svg" alt="Facebook de Viajes Sol" /></a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("buscar").addEventListener("click", function () {
+        alert("Buscando...");
+      });
+
+      document.getElementById("aceptar").addEventListener("click", function () {
+        document.getElementById("cookies").hidden = true;
+        // El botón desaparece: el foco vuelve al principio para no perderlo
+        document.querySelector(".saltar").focus();
+      });
+
+      // INC-07: validar todos los campos y explicar cada error
+      var formulario = document.getElementById("reserva");
+
+      function mensajeDeError(campo) {
+        if (campo.validity.badInput) return "Escribe una fecha completa y válida.";
+        if (campo.required && campo.value.trim() === "") {
+          if (campo.id === "nombre") return "Escribe tu nombre.";
+          if (campo.id === "email") return "Escribe tu email.";
+          return "Elige una excursión.";
+        }
+        if (campo.validity.typeMismatch) {
+          return "Escribe un email válido, por ejemplo nombre@correo.com.";
+        }
+        return "";
+      }
+
+      formulario.addEventListener("submit", function (evento) {
+        evento.preventDefault();
+        var primeroMal = null;
+        document.getElementById("msg").textContent = "";
+
+        formulario.querySelectorAll("input, select").forEach(function (campo) {
+          var texto = mensajeDeError(campo);
+          var hueco = document.getElementById("error-" + campo.id);
+          hueco.textContent = texto ? "Error: " + texto : "";
+          if (texto) {
+            campo.setAttribute("aria-invalid", "true");
+            campo.setAttribute("aria-describedby", hueco.id);
+            primeroMal = primeroMal || campo;
+          } else {
+            campo.setAttribute("aria-invalid", "false");
+            campo.removeAttribute("aria-describedby");
+          }
+        });
+
+        if (primeroMal) {
+          // Al enfocarlo, el lector lee la etiqueta y el error
+          primeroMal.focus();
+        } else {
+          document.getElementById("msg").textContent = "Reserva enviada";
+          formulario.reset();
+        }
+      });
+    </script>
+  </body>
+</html>

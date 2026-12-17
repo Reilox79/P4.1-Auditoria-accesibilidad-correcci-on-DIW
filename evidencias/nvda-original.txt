@@ -1,0 +1,65 @@
+NVDA 2026.3 (portátil, sin voz) con Microsoft Edge 159. Página: original/index.html
+Las listas salen del propio NVDA mediante un complemento; Tab y Enter se enviaron con un script.
+Se han quitado las líneas que no son de la página.
+
+## L1 titulo
+  "Document - Personal: Microsoft​ Edge"
+## L2 lista de encabezados
+# 7 elementos
+  "Descubre España con nosotros"
+  "Nuestras excursiones"
+  "Toledo monumental"
+  "Ruta del Quijote"
+  "Cuenca y sus hoces"
+  "Disponibilidad"
+  "Reserva tu plaza"
+## L3 regiones
+# 1 elementos
+  "sección, Nombre *, edición, Email *, edición, Fecha (dd/mm/aaaa), edición, cuadro combinado, contraído, Excursión, * campos obligatorios, cliqueable, Reservar"
+## L4 lista de enlaces
+# 6 elementos
+  "Haz clic aquí"
+  "Leer más"
+  "Leer más"
+  "Aviso legal"
+  "instagram; misma página"
+  "facebook; misma página"
+## L5 imagenes
+# 5 elementos
+  "Para obtener las descripciones de las imágenes, abre el menú contextual., Gráfico sin descripción, cliqueable"
+  "imagen1.jpg, gráfico"
+  "foto, gráfico"
+  "instagram, Gráfico sin descripción, misma página, enlace"
+  "facebook, Gráfico sin descripción, misma página, enlace"
+## L6 tabla
+# 1 elementos
+  "tabla, con 4 filas y 3 columnas, fila 1, columna 1, Excursión, columna 2, Fecha, columna 3, Estado, fila 2, columna 1, Toledo monumental, columna 2, 12/12, columna 3, ●, fila 3, columna 1, Ruta del Quijote, columna 2, 19/12, columna 3, ●, fila 4, columna 1, Cuenca y sus hoces, columna 2, 20/12, columna 3, ●"
+## L7 campos del formulario
+# 4 elementos
+  "sección, Nombre *, edición"
+  "Email *, edición"
+  "Fecha (dd/mm/aaaa), edición"
+  "cuadro combinado, contraído, Excursión"
+  "Document, documento"
+  "Viajes Sol"
+## Recorrido con Tab
+  "sección, cliqueable, Reservar"
+  "Haz clic aquí, enlace"
+  "Leer más, enlace"
+  "Leer más, enlace"
+  "formulario región"
+  "Nombre *, edición, en blanco"
+  "Email *, edición, en blanco"
+  "Fecha (dd/mm/aaaa), edición, en blanco"
+  "cuadro combinado, Excursión, contraído"
+  "Aviso legal, enlace"
+  "instagram, Gráfico sin descripción, misma página, enlace"
+  "facebook, Gráfico sin descripción, misma página, enlace"
+## L8 enviar vacio (Enter)
+  "Document, documento"
+  "Viajes Sol"
+  "sección, cliqueable, Reservar"
+## L9 enviar relleno (Enter)
+## L9 (solo posible con raton)
+  "Reserva tu excursión - Viajes Sol, documento"
+  "misma página, enlace, Saltar al contenido"
